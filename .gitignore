@@ -1,0 +1,6 @@
+env
+.env
+README
+__pycache__
+uploads/
+node_modules
